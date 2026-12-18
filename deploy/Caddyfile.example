@@ -1,0 +1,9 @@
+# Configuration template only. Do not start a public listener before owner approval.
+voice.example.invalid {
+    @twilio path /voice /relay
+    handle @twilio {
+        reverse_proxy 127.0.0.1:8878
+    }
+    respond 404
+}
+

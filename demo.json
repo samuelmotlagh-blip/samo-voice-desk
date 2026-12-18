@@ -1,0 +1,37 @@
+[
+  {
+    "type": "setup",
+    "customParameters": {
+      "locale": "it-IT"
+    }
+  },
+  {
+    "type": "prompt",
+    "voicePrompt": "Quali sono gli orari?",
+    "last": true
+  },
+  {
+    "type": "dtmf",
+    "digit": "2"
+  },
+  {
+    "type": "prompt",
+    "voicePrompt": "Can I try an appointment?",
+    "last": true
+  },
+  {
+    "type": "prompt",
+    "voicePrompt": "Thursday please",
+    "last": true
+  },
+  {
+    "type": "prompt",
+    "voicePrompt": "Talk to a human",
+    "last": true
+  },
+  {
+    "type": "prompt",
+    "voicePrompt": "Goodbye",
+    "last": true
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "samo-twilio-voice-desk-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.mjs",
+    "start:gateway": "node gateway.mjs"
+  },
+  "dependencies": {
+    "twilio": "6.4.1",
+    "ws": "8.23.4"
+  }
+}
